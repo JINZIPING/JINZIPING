@@ -20,6 +20,9 @@
 - TapTap - AI Backend Engineer Intern, 5 months
 
 ## 🧩 Public Work
+[keymap](https://github.com/JINZIPING/keymap)  
+**macOS CLI**: A lightweight keyboard remapper. Caps Lock acts as Esc when tapped and Control when held, and Tab + H/J/K/L act as the arrow keys.
+
 [go-path-value-trie](https://github.com/JINZIPING/go-path-value-trie)  
 **Data Structure**: A Golang generic trie for high-speed prefix recall, autocomplete, and ranked search suggestions, with custom values stored along each path.
 

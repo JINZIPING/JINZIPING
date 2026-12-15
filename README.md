@@ -20,8 +20,8 @@
 - TapTap - AI Backend Engineer Intern, 5 months
 
 ## 🧩 Public Work
-[slate](https://github.com/JINZIPING/slate)  
-**macOS App**: Keeps agent skills in one local store, groups them into named slates, and exports a slate into a project's `.claude/skills` and `.agents/skills` in one step.
+[slate](https://github.com/JINZIPING/slate) · [website](https://slate.sharkshark-studio.xyz)  
+**macOS & Windows App**: Keeps agent skills in one local store, groups them into slates, and keeps each project's skills in sync for Claude Code, Cursor, Codex and more.
 
 [keymap](https://github.com/JINZIPING/keymap)  
 **macOS CLI**: A lightweight keyboard remapper. Caps Lock acts as Esc when tapped and Control when held, and Tab + H/J/K/L act as the arrow keys.
